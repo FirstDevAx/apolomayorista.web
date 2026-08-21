@@ -1,0 +1,6 @@
+HANDLE/ID,TITULO PRODUCTO,CATEGORÍA,PRECIO VENTA ARS,MÍNIMO CANTIDAD,ES COMBO DNI,POD EXCLUSIVO
+combo-heroico-01,Combo Aliado Heroico ($150k x $100k),Combos Financiados,100000.00,1,SÍ (Financia $50k),NO
+combo-titan-01,Combo Aliado Titán ($100k x $75k),Combos Financiados,75000.00,1,SÍ (Financia $25k),NO
+combo-olimpo-01,Combo Aliado Olimpo ($75k x $50k),Combos Financiados,50000.00,1,SÍ (Financia $25k),NO
+acc-anteojo-sun-01,Lentes Importados Sun Gold Trend,Accesorios Mayoristas,2500.00,3,NO,NO
+pod-oversize-apolo-01,Remera Oversize 11:11 Lineal Apolo,Edición POD Global,35000.00,1,NO,Printify API
